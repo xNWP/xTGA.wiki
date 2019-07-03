@@ -87,11 +87,18 @@ Compiling For Linux
 
 Since there are many flavors of Linux out there we will be assuming that you are running a modern version of Ubuntu.
 
-The first thing you'll need is git, if you plan on running the included tests you will need git.
+The first thing you'll need is git, if you plan on running the included tests you will need a version of git that git lfs, git >= 1.8.2.
 
-`sudo apt-get install git`
+```
+sudo apt-get install git
 
-You will also need cmake you will need at least version 3.14. However most PPA's don't have this unfortunately, you can simply download the package from [their website](https://cmake.org/download/).
+(optional for tests)
+sudo apt-get install git-lfs
+```
+
+If you do want to run the tests and installing git-lfs fails [read this](https://github.com/git-lfs/git-lfs/wiki/Installation).
+
+You will also need cmake, you will need at least version 3.14. However most PPA's unfortunately don't have this version, you can simply download the package from [their website](https://cmake.org/download/).
 
 Also needed is a C++ Compiler Supporting C++11 (we use g++-9 which is included in the ubuntu-toolchain-r-test PPA)
 
