@@ -1,5 +1,3 @@
-Compiling The Code
-==================
 NOTE: if you'd rather not deal with the hassle of compiling code (we get it) grab a binary for your system from our [releases page](https://github.com/xNWP/xTGA/releases).
 
 ### Table Of Contents ###
