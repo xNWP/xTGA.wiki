@@ -51,7 +51,7 @@ int main()
 }
 ```
 
-- `#include "xTGA/xTGA.h"` -- This simply includes the main header for the library, it is also possible to include only some of the headers to save on compilation time if deisired.
+- `#include "xTGA/xTGA.h"` -- This simply includes the main header for the library, it is also possible to include only some of the headers to save on compilation time if desired.
 - `xtga::TGAFile* MyFile = xtga::TGAFile::Alloc("MyImage.tga", &err);` -- This creates a new TGAFile object that loads an image at the relative filepath `MyImage.tga`. It also takes in our `ERRORCODE` argument `err`, the value of `err` will be changed depending on the result of the loading operation, this pattern is found throughout the library and is a good way to determine what exactly caused an operation to fail.
 - `if (err != xtga::ERORCODE::NONE)` -- This simply checks that our operation didn't signal an error, if it does it prints out the error code and returns -1.
 - `xtga::ManagedArray<xtga::pixelformats::RGBA8888>* Image = MyFile->GetImageRGBA(&AlphaType, &err);` -- This returns a `ManagedArray` of `RGBA8888` values that we can use to view pixel values. The returned array will place the first pixel in the top left position. We are passing through our error/status code holder `err` again to check for errors, we're also passing through the variable `AlphaType` which will be modified to indicate the type of alpha the image contains.
