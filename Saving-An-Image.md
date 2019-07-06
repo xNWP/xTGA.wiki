@@ -4,7 +4,7 @@ The general workflow is to generate a `Parameters` object based on the desired o
 Table Of Contents
 =================
 - [C++ Example](#cpp-example)
-- [C Example](#c-example)
+- [C Example](#example-c)
 
 <a name="cpp-example"></a>
 #### C++ Example ####
@@ -71,7 +71,7 @@ int main()
 }
 ```
 
-<a name="c-example"></a>
+<a name="example-c"></a>
 #### C Example ####
 
 The only notable difference here is the `xtga_FreeMem()` function which is a general function for freeing memory from the library. **It should only ever be used if the object was created by the library, but lacks a Free() function designated for it.**
